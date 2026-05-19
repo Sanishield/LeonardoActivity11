@@ -1,0 +1,38 @@
+1. ip a 
+What is your IP address? iPv4 192.168.100.8
+What is the name of your network interface? wlan0
+2. ip route
+What is your default gateway? bash - default via 192.168.100.1 dev wlan0
+3. ping -c 4 google.com
+Did the request succeed? Yes 4 packets transmitted, 4 received, 0% pocket loose
+What is the average time? 
+Bash- rtt min/avg/max/mdev 36.429/38.320/39.443/1.153 ms So the average time is: 38:320 ms (milliseconds)
+4. nslookup google.com
+What IP address is returned?
+IPv4: 142.251.220.174 (If the question expects a single answer)
+IPv6: 2404.6800.4017:801: :200e
+5. traceroute google.com
+How many hops does it take to reach Google?
+Hop 10 - mnl07s02-in-f14.1e100.net (142.251.220.174)
+6. ss -tulnp
+List at least 2 open ports - 22/tcp, 80/http
+What service is running on those ports? SSH (Secure Shell),HTTP (Web Server)
+
+7. nmap scanme.nmap.org
+What ports are open? 22/tcp,80/tcp,8084/tcp,9000/tcp,9929/tcp,3133/tcp 
+What service are detected? SSH, HTTP, WEBSNP, cslisener, nping-echo, elite
+
+8. tcpdump -D
+What interface will you use? wlan0 It is marked as: (Up, Running, wireless, Associated)
+9. sudo tcpdump - I eth0
+What kind of traffic didyou see?
+The traffic you are seeing is Ethernet traffic (link-type EN10mb) means the captured packets are at the Ethernet layer 2. This includes typical network traffic like; IP packets (TCP/UDP), ARP request, Other local network communications.
+
+Why do some commands require sudo? sudo stands for “superuser do”. It temporarily gives your command root-level access, meaning it can do anything on the system.
+Accessing protected many important files (like /etc/passwd, /etc/shadow) are restricted so normal users can’t accidentally break the system.
+
+What is the importance of nmap in cybersecurity? 
+Nmap (Network Mapper) is one of the most important tools in cybersecurity because it lets you see what’s exposed on a network—before an attacker does.
+
+How can tcpdump help in monitoring attacks?
+tcpdump is a command-line packet analyzer that lets you capture and inspect raw network traffic in real time. In cybersecurity, that’s powerful because attacks often reveal themselves in the traffic itself.
